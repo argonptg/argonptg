@@ -8,8 +8,6 @@ Gosto de explorar novas tecnologias, desenvolver soluções para problemas reais
 
 Você pode me encontrar no Twitter/X como [@argonptg](https://twitter.com/argonptg) e no Discord pelo mesmo nome.
 
----
-
 ## About Me
 
 Hello! I'm Davi, also known as **argonptg** on GitHub. I'm a technology student and developer, currently working as an IT Apprentice.
